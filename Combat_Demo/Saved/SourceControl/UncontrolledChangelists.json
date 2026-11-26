@@ -1,0 +1,32 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/StarterContent/Maps/Advanced_Lighting_BuiltData.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/BP_Daedalus.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/BP_Minotaur.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/Blueprints/BP_Amulet.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/Blueprints/BP_Feather.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/Blueprints/BP_Feather_Real.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/Blueprints/BP_Thread.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/Blueprints/BP_Wax.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/BP_Wax.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/BP_Thread.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/BP_Feather_Real.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/BP_Feather.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/BP_Amulet.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/Blueprints/Collectables/BP_Amulet.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/Blueprints/Collectables/BP_Feather.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/Blueprints/Collectables/BP_Feather_Real.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/Blueprints/Collectables/BP_Thread.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/Blueprints/Collectables/BP_Wax.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/BP_ExitWall.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/Blueprints/BP_BreakableWall.uasset",
+				"C:/Users/lucas/School/ETSU/Fall 2026/Principles of Game Design/Unreal Projects/PoG-Level/Combat_Demo/Content/BP_BreakableWall.uasset"
+			]
+		}
+	]
+}
